@@ -1,0 +1,9 @@
+pandas
+numpy
+scikit-learn
+beautifulsoup4
+requests
+sentence-transformers
+textstat
+nltk
+jupyter
